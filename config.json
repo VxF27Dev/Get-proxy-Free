@@ -1,0 +1,11 @@
+{
+    "telegram": {
+        "bot_token": "YOUR_BOT_TOKEN_HERE",
+        "chat_id": "YOUR_CHAT_ID_HERE"
+    },
+    "settings": {
+        "threads": 500,
+        "timeout": 8,
+        "send_interval_hours": 2
+    }
+}
